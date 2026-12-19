@@ -18,8 +18,8 @@ VR Controllers
                              
   3rd person                 the game's camera with the game's normal controls (right stick = camera)
   
-  Right grip held + swing    MELEE: swing the right controller = light attack (RB); reach behind your head first = heavy (RT)
-                               Every fast swing attacks ([Melee] AttackMode = Contact: only when the weapon is near an enemy)
+  **Right grip held + swing    MELEE: swing the right controller = light attack (RB); reach behind your head first = heavy (RT)
+                               Every fast swing attacks ([Melee] AttackMode = Contact: only when the weapon is near an enemy)**
 
   Left grip                  LB;  left grip held + left stick = d-pad
   
