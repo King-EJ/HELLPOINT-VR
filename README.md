@@ -33,6 +33,9 @@ VR Controllers
   
   Left grip + R3             live adjust of the hands
 
+Issuses
+-
+  * have to use Keyboard in main menu
 
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
 
